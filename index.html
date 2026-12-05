@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gonsalito da Silva — Design Gráfico</title>
+<meta name="description" content="Portfólio de Gonsalito da Silva, designer gráfico: identidade visual, embalagem, editorial e cartazes.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%23e8380b'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#efeae0;--ink:#141210;--hot:#e8380b;--blue:#2b3fff;--sun:#ffc93c;--pink:#ff9ecb;--leaf:#0f6b4f;--ease:cubic-bezier(.2,.8,.2,1);--mx:0;--my:0}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--paper);color:var(--ink);font:400 clamp(1rem,.9rem + .4vw,1.25rem)/1.5 "Bricolage Grotesque",system-ui,sans-serif;overflow-x:clip}
+/* grão de papel por cima de tudo */
+body::after{content:"";position:fixed;inset:0;z-index:20;pointer-events:none;opacity:.12;mix-blend-mode:multiply;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='.9' numOctaves='2'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>")}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;padding:0}
+em{font:italic 400 1.05em "Instrument Serif",Georgia,serif;letter-spacing:-.01em;color:var(--hot)}
+h1,h2,.mail{font-weight:800;letter-spacing:-.045em;line-height:.9}
+::selection{background:var(--hot);color:var(--paper)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:4px}
+section{padding:clamp(4rem,10vw,9rem) 4vw}
+.hot{fill:var(--hot)}.blue{fill:var(--blue)}.sun{fill:var(--sun)}.pink{fill:var(--pink)}.leaf{fill:var(--leaf)}.ink{fill:var(--ink)}.paper{fill:var(--paper)}
+.ln{fill:none;stroke:var(--ink);stroke-width:2}
+
+@keyframes rise{to{transform:none}}
+@keyframes pop{from{scale:0}}
+@keyframes spin{to{rotate:360deg}}
+@keyframes bob{50%{translate:0 -12px}}
+@keyframes drift{to{translate:-100px 0}}
+@keyframes marquee{to{translate:-50% 0}}
+.spin{animation:spin 18s linear infinite;transform-box:fill-box;transform-origin:center}
+.bob{animation:bob 4s ease-in-out infinite}
+
+.top{position:fixed;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 4vw;color:#fff;mix-blend-mode:difference}
+.logo{font-weight:800;font-size:1.5rem;letter-spacing:-.05em}
+.logo em{color:inherit}
+nav{display:flex;gap:clamp(1rem,3vw,2.5rem)}
+nav a,.social a{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .4s var(--ease)}
+nav a:hover,.social a:hover{background-size:100% 2px}
+
+.hero{position:relative;isolation:isolate;min-height:100svh;display:grid;align-content:end;gap:2.5rem;padding-top:7rem;padding-bottom:4vw;overflow:clip}
+h1{font-size:clamp(3rem,min(11.5vw,16svh),13rem)}
+.line{display:block;overflow:hidden;padding:.04em 0 .14em;margin-bottom:-.14em}
+.line>span{display:block;transform:translateY(115%);animation:rise 1s var(--ease) forwards}
+.line:nth-child(2)>span{animation-delay:.12s}
+.line:nth-child(3)>span{animation-delay:.24s}
+.hero-foot{display:flex;justify-content:space-between;align-items:end;gap:2rem}
+@keyframes fade{from{opacity:0;translate:0 20px}}
+.lede{max-width:36ch;animation:fade 1s .5s var(--ease) backwards}
+.badge{width:clamp(6.5rem,12vw,10rem);flex:none;animation:pop .8s .7s var(--ease) backwards}
+.badge text{font-size:17px;font-weight:800;text-transform:uppercase;fill:var(--ink)}
+.shape{position:absolute;z-index:-1;translate:calc(var(--mx)*var(--d)) calc(var(--my)*var(--d));transition:translate .4s ease-out}
+.s1{--d:-50px;width:38vw;aspect-ratio:1;right:-6vw;top:9vh;border-radius:50%;background:var(--hot);animation:pop 1s .2s var(--ease) backwards}
+.s2{--d:70px;width:11vw;aspect-ratio:1;left:58%;bottom:16vh;background:var(--blue);animation:pop .8s .5s var(--ease) backwards,spin 20s linear infinite}
+.s3{--d:30px;width:16vw;aspect-ratio:2;left:22%;top:15vh;border-radius:16vw 16vw 0 0;background:var(--sun);animation:pop .8s .4s var(--ease) backwards,bob 5s ease-in-out infinite}
+
+.marquee{width:104vw;margin:3rem -2vw;rotate:-2deg;background:var(--ink);color:var(--paper);overflow:hidden;padding:.6rem 0}
+.marquee div{display:flex;width:max-content;animation:marquee 28s linear infinite}
+.marquee span{display:flex;align-items:center;gap:2rem;padding-right:2rem;font-size:clamp(1.5rem,4vw,3.25rem);font-weight:800;letter-spacing:-.03em;white-space:nowrap}
+.marquee svg{width:.7em;height:.7em;fill:var(--hot)}
+
+.sec{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:clamp(2rem,5vw,4rem)}
+h2{font-size:clamp(2.5rem,8vw,7rem)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(2rem,4vw,4rem) 3vw}
+.card{grid-column:span 7}
+.card:nth-child(4n+2),.card:nth-child(4n+3){grid-column:span 5}
+.card:nth-child(even){transition-delay:.12s}
+.art{height:clamp(16rem,38vw,34rem);overflow:hidden;transition:border-radius .6s var(--ease),rotate .6s var(--ease)}
+.art svg{display:block;width:100%;height:100%;transition:scale .8s var(--ease)}
+.card:hover .art{border-radius:2.5rem;rotate:-1deg}
+.card:hover .art svg{scale:1.1}
+.card figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding-top:1rem}
+.card h3{font-size:1.5em;font-weight:800;letter-spacing:-.03em}
+.card h3::after{content:" ↗";display:inline-block;opacity:0;translate:-.4em .2em;transition:.4s var(--ease)}
+.card:hover h3::after{opacity:1;translate:0}
+.wave{animation:drift 3s linear infinite}
+
+.about{display:grid;gap:clamp(3rem,6vw,6rem)}
+.big{font-size:clamp(1.75rem,4.6vw,4.25rem);line-height:1.1;letter-spacing:-.03em;max-width:22ch}
+.services li{position:relative;isolation:isolate;display:grid;grid-template-columns:4rem 1fr 1.2fr;gap:1rem;align-items:baseline;padding:1.5rem 1rem;border-top:2px solid var(--ink);transition-duration:.45s}
+.services li::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--ink);scale:1 0;transform-origin:bottom;transition:scale .45s var(--ease)}
+.services li:hover{color:var(--paper);padding-left:2.5rem}
+.services li:hover::before{scale:1}
+.services h3{font-size:clamp(1.5rem,3.2vw,2.75rem);font-weight:800;letter-spacing:-.03em;line-height:1}
+
+.contact{position:relative;isolation:isolate;overflow:clip;background:var(--ink);color:var(--paper);display:grid;gap:2rem}
+.mail{font-size:clamp(3rem,10.5vw,11rem);justify-self:start}
+.mail span{display:inline-block;transition:rotate .5s var(--ease),color .5s}
+.mail:hover span{rotate:45deg;color:var(--hot)}
+.burst{position:absolute;z-index:-1;width:26vw;right:-8vw;top:-8vw;fill:var(--blue)}
+.social{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;margin-top:3rem}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding:1.5rem 4vw;background:var(--ink);color:var(--paper);font-size:.85em;border-top:1px solid #efeae033}
+
+/* só esconde para revelar se o JS estiver ativo */
+.js .reveal{opacity:0;translate:0 3rem;transition:.9s var(--ease)}
+.js .reveal.in{opacity:1;translate:0}
+
+@media (max-width:700px){
+  .card,.card:nth-child(n){grid-column:1/-1}
+  .services li{grid-template-columns:2.5rem 1fr}
+  .services p{grid-column:2}
+  .s1{width:62vw;top:12vh}
+  .s2{width:18vw;left:12%;top:34vh;bottom:auto}
+  .s3{width:28vw;left:6%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .line>span{transform:none}
+  .js .reveal{opacity:1;translate:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 100 100"><rect x="18" y="18" width="64" height="64"/><rect x="18" y="18" width="64" height="64" transform="rotate(45 50 50)"/></symbol>
+  <path id="w" d="M-100 0q25-30 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0"/>
+</svg>
+
+<header class="top">
+  <a class="logo" href="#topo" aria-label="Gonsalito da Silva — início">G<em>&amp;</em>S</a>
+  <nav aria-label="Principal">
+    <a href="#trabalhos">Trabalhos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="topo">
+  <div class="shape s1"></div><div class="shape s2"></div><div class="shape s3"></div>
+  <h1>
+    <span class="line"><span>Design gráfico</span></span>
+    <span class="line"><span>com <em>alma</em>, cor</span></span>
+    <span class="line"><span>&amp; <em>intenção</em>.</span></span>
+  </h1>
+  <div class="hero-foot">
+    <p class="lede">Sou Gonsalito da Silva, designer gráfico. Crio identidades visuais, embalagens e peças editoriais para marcas que querem ser lembradas.</p>
+    <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
+      <path id="ring" d="M22 100a78 78 0 1 1 156 0a78 78 0 1 1-156 0" fill="none"/>
+      <g class="spin"><text><textPath href="#ring" textLength="484">Disponível para projetos * 2027 * </textPath></text></g>
+      <use href="#star" x="65" y="65" width="70" height="70" class="hot"/>
+    </svg>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div><span>
+  Identidade visual <svg><use href="#star"/></svg> Embalagem <svg><use href="#star"/></svg> Editorial <svg><use href="#star"/></svg> Cartazes <svg><use href="#star"/></svg> Tipografia <svg><use href="#star"/></svg> Ilustração <svg><use href="#star"/></svg>
+</span></div></div>
+
+<section id="trabalhos">
+  <div class="sec"><h2>Trabalhos <em>selecionados</em></h2><span>(06)</span></div>
+  <!-- As artes abaixo são ilustrações de exemplo: troque cada <svg> por <img src="..." alt="..."> dos seus projetos -->
+  <div class="grid">
+    <article class="card reveal"><figure>
+      <div class="art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sol nascente laranja sobre fundo amarelo">
+        <rect width="400" height="300" class="sun"/>
+        <circle class="ln" cx="200" cy="210" r="110"/><circle class="ln" cx="200" cy="210" r="150"/><circle class="ln" cx="200" cy="210" r="190"/>
+        <circle class="hot bob" cx="200" cy="210" r="78"/>
+        <rect y="210" width="400" height="90" class="ink"/>
+        <text x="200" y="258" text-anchor="middle" class="paper" font-size="26" font-weight="800" letter-spacing="10">AURORA</text>
+      </svg></div>
+      <figcaption><h3>Café Aurora</h3><p>Identidade visual — 2026</p></figcaption>
+    </figure></article>
+
+    <article class="card reveal"><figure>
+      <div class="art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ondas brancas e círculo rosa sobre fundo azul">
+        <rect width="400" height="300" class="blue"/>
+        <circle class="pink bob" cx="285" cy="85" r="48"/>
+        <g class="wave" fill="none" stroke="#efeae0" stroke-width="7"><use href="#w" y="150"/><use href="#w" y="190"/><use href="#w" y="230"/></g>
+      </svg></div>
+      <figcaption><h3>Festival Maré</h3><p>Cartaz — 2026</p></figcaption>
+    </figure></article>
+
+    <article class="card reveal"><figure>
+      <div class="art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Letra L serifada com linhas de texto sobre fundo rosa">
+        <rect width="400" height="300" class="pink"/>
+        <text x="70" y="250" class="ink" font-family="Instrument Serif,Georgia,serif" font-style="italic" font-size="290">L</text>
+        <g class="ink"><rect x="220" y="70" width="120" height="6"/><rect x="220" y="90" width="120" height="6"/><rect x="220" y="110" width="80" height="6"/><rect x="220" y="150" width="120" height="6"/><rect x="220" y="170" width="100" height="6"/></g>
+        <rect class="blue spin" x="270" y="195" width="52" height="52"/>
+      </svg></div>
+      <figcaption><h3>Revista Lote</h3><p>Editorial — 2025</p></figcaption>
+    </figure></article>
+
+    <article class="card reveal"><figure>
+      <div class="art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Embalagem clara com rótulo rosa sobre fundo verde">
+        <rect width="400" height="300" class="leaf"/>
+        <ellipse class="sun bob" cx="95" cy="150" rx="22" ry="56" transform="rotate(-25 95 150)"/>
+        <ellipse class="sun bob" cx="305" cy="150" rx="22" ry="56" transform="rotate(25 305 150)"/>
+        <rect class="ink" x="165" y="38" width="70" height="26" rx="6"/>
+        <rect class="paper" x="130" y="58" width="140" height="200" rx="14"/>
+        <circle class="pink" cx="200" cy="158" r="46"/>
+        <text x="200" y="166" text-anchor="middle" class="ink" font-size="24" font-weight="800">mato</text>
+      </svg></div>
+      <figcaption><h3>Sabão Mato</h3><p>Embalagem — 2025</p></figcaption>
+    </figure></article>
+
+    <article class="card reveal"><figure>
+      <div class="art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Letras Aa laranja com estrela amarela sobre fundo preto">
+        <rect width="400" height="300" class="ink"/>
+        <text x="185" y="235" text-anchor="middle" class="hot" font-size="230" font-weight="800" letter-spacing="-12">Aa</text>
+        <use href="#star" x="285" y="35" width="80" height="80" class="sun spin"/>
+      </svg></div>
+      <figcaption><h3>Tipo Brasa</h3><p>Tipografia — 2024</p></figcaption>
+    </figure></article>
+
+    <article class="card reveal"><figure>
+      <div class="art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Círculo azul sobre xadrez preto e fundo laranja">
+        <pattern id="ck" width="50" height="50" patternUnits="userSpaceOnUse"><rect width="25" height="25"/><rect x="25" y="25" width="25" height="25"/></pattern>
+        <rect width="400" height="300" class="hot"/>
+        <rect y="150" width="400" height="150" fill="url(#ck)"/>
+        <circle class="paper" cx="200" cy="150" r="92"/>
+        <circle class="blue bob" cx="200" cy="150" r="66"/>
+      </svg></div>
+      <figcaption><h3>Estúdio Orla</h3><p>Branding — 2024</p></figcaption>
+    </figure></article>
+  </div>
+</section>
+
+<section id="sobre" class="about">
+  <p class="big reveal">Acredito em design <em>claro</em>, <em>corajoso</em> e feito para durar — do primeiro rabisco ao arquivo final.</p>
+  <ul class="services">
+    <li class="reveal"><span>01</span><h3>Identidade visual</h3><p>Logotipos, sistemas de marca e manuais de uso.</p></li>
+    <li class="reveal"><span>02</span><h3>Embalagem</h3><p>Rótulos e caixas que se destacam na prateleira.</p></li>
+    <li class="reveal"><span>03</span><h3>Editorial</h3><p>Revistas, livros e relatórios com ritmo e respiro.</p></li>
+    <li class="reveal"><span>04</span><h3>Cartazes &amp; ilustração</h3><p>Peças para eventos, campanhas e redes sociais.</p></li>
+  </ul>
+</section>
+
+<section id="contato" class="contact">
+  <svg class="burst spin" aria-hidden="true" viewBox="0 0 100 100"><use href="#star"/></svg>
+  <p class="reveal">Tem um projeto em mente?</p>
+  <!-- Troque o e-mail e os perfis abaixo pelos seus -->
+  <a class="mail reveal" href="mailto:contato@exemplo.com">Vamos <em>conversar</em> <span>↗</span></a>
+  <ul class="social reveal">
+    <li><a href="mailto:contato@exemplo.com">contato@exemplo.com</a></li>
+    <li><a href="https://www.instagram.com/">Instagram</a></li>
+    <li><a href="https://www.behance.net/">Behance</a></li>
+    <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <span>© 2026 Gonsalito da Silva</span>
+  <a href="#topo">Voltar ao topo ↑</a>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+const track = document.querySelector('.marquee div');
+track.innerHTML += track.innerHTML; // segunda cópia para o loop contínuo
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), {threshold: .15});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+addEventListener('pointermove', e => {
+  const s = document.documentElement.style;
+  s.setProperty('--mx', e.clientX / innerWidth - .5);
+  s.setProperty('--my', e.clientY / innerHeight - .5);
+});
+</script>
+</body>
+</html>
